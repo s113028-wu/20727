@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Racing Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>3D Endless Racer</h1>
+    <div id="game-container">
+        <canvas id="gameCanvas"></canvas>
+        <div id="ui">
+            <h2>Score: <span id="score">0</span></h2>
+        </div>
+        <div id="distance-display">
+            <h3>Distance: <span id="distance">0</span> m</h3>
+        </div>
+        <div id="powerup-status">
+            <h3>Power-up: <span id="powerup">None</span></h3>
+        </div>
+        <div id="start-screen">
+            <h2>3D Endless Racer</h2>
+            <p>Use the Left and Right arrow keys to dodge the obstacles.</p>
+            <button id="start-button">Start Game</button>
+        </div>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
